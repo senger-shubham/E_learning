@@ -9,7 +9,7 @@
 </head>
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark " style="background-color: #6d28d9; color: #fff;">
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top " style="background-color: #6d28d9; color: #fff;">
   <div class="container-fluid">
     <!-- Brand -->
     <a class="navbar-brand fw-bold text-white" href="Home.jsp">Shubham</a>
